@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Roulette</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Roulette Master</h1>
+        </header>
+
+        <main>
+            <div class="roulette-section">
+                <div class="wheel-wrapper">
+                    <div id="pointer"></div>
+                    <canvas id="roulette-wheel" width="400" height="400"></canvas>
+                </div>
+                
+                <div class="action-section">
+                    <button id="spin-button">SPIN!</button>
+                    <div id="result-display">Result will appear here</div>
+                </div>
+            </div>
+
+            <div class="items-section">
+                <h2>Manage Items</h2>
+                <div class="input-group">
+                    <input type="text" id="item-input" placeholder="Enter item name...">
+                    <button id="add-button">Add</button>
+                </div>
+                <ul id="item-list">
+                    <!-- Items will be added here -->
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
